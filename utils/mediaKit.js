@@ -124,7 +124,7 @@ function ctx(sock, msg, args = []) {
   const sender = msg.key.fromMe ? me : (msg.key.participant || chat);
   const ci = ctxInfoOf(msg.message);
   const body = textOf(msg.message);
-  // The loader's args are the truth (they already exclude the prefix and the command word, even for ". cmd").
+  // The loader's args are the truth.
   // The raw body is only used to keep line breaks when it agrees with the args.
   const argText = (args || []).join(' ').trim();
   let text = argText;
@@ -188,7 +188,7 @@ async function getRetry(url, opts = {}, tries = 3) {
   throw last;
 }
 
-/* ───────────── songs through the Keith API (same one your .spotify uses) ───────────── */
+/* ───────────── songs through the Ke API ───────────── */
 async function songAudio(queryOrVideo) {
   const yts = require('yt-search');
   const { KEITH_BASE } = require('../config/apis');
