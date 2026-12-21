@@ -1,8 +1,7 @@
 # Dependencies
 node_modules/
 
-# WhatsApp authentication credentials — NEVER commit these, they grant
-# full access to the linked WhatsApp account.
+# WhatsApp authentication credentials.
 auth_info_baileys/
 
 # Logs
@@ -10,7 +9,7 @@ auth_info_baileys/
 npm-debug.log*
 log.txt
 
-# Environment variables
+# Environment vars
 .env
 
 # OS files
